@@ -18,6 +18,7 @@ int main () {
     }
 
     int q;
+    
     printf("\nENTER ELEMENT YOU WANT TO FIND : ");
     scanf("%d",&q);
 
