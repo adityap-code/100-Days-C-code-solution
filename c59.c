@@ -6,6 +6,8 @@
 int main() {
     int n, k;
 
+    printf("Enter Array : ");
+
     if (scanf("%d", &n) != 1 || n <= 0) {
         return 0;
     }
@@ -16,6 +18,9 @@ int main() {
             return 0;
         }
     }
+
+    printf("Enter Value Of K : ");
+    
 
     if (scanf("%d", &k) != 1 || k <= 0 || k > n) {
         printf("-1\n");
