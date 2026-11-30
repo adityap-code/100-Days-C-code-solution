@@ -8,6 +8,8 @@ The product of any prefix or suffix of nums is guaranteed to fit in a 32-bit int
 int main(void) {
     int n;
 
+    printf("Enter Array Size : ");
+
     if (scanf("%d", &n) != 1 || n <= 0) {
         return 0;
     }
