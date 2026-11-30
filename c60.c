@@ -9,6 +9,8 @@ Print the maximum elements for each window separated by spaces as output.*/
 int main() {
     int n, k;
 
+    printf("Enter array : ");
+    
     if (scanf("%d", &n) != 1 || n <= 0) {
         return 0;
     }
