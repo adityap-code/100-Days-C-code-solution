@@ -11,8 +11,7 @@ enum Status {
 
 int main()
 {
-    printf("SUCCESS=%d, FAILURE=%d, TIMEOUT=%d\n",
-           SUCCESS, FAILURE, TIMEOUT);
+    printf("SUCCESS=%d, FAILURE=%d, TIMEOUT=%d\n",SUCCESS, FAILURE, TIMEOUT);
 
     return 0;
 }
